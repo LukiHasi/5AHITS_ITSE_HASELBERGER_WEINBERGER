@@ -111,7 +111,50 @@ das Skript serverseitig, dass nur `@htl-braunau.at`-Adressen übernommen werden.
 Der Code liegt in einem GitHub-Repository. Die Domain wird über **Vercel**
 bereitgestellt, das bei jedem Push automatisch die neueste Version veröffentlicht
 (Continuous Deployment). Eine Änderung am Code ist dadurch nach kurzer Zeit live.
- 
+
+
+
+
+## Ausführung des Angriffs und Ergebnisse/Erkenntnisse 
+
+### Ausführung des Angriffs
+
+GAR NICHT
+
+**Warum?**
+
+Bei unserem Projekt gab es  ein wesentliches Problem, und zwar das Senden der E-Mails ohne eigenen Mailserver. Wir verwendeten verschiedene Tools, die zum versenden von Newsletter gedacht sind. Unter anderem ***Sender.net***, ***Rapidmail*** und ***Brevo***. All diese Plattformen waren für unser Vorhaben sehr vielversprechend. Wir konnten E-Mails verschicken, ohne im Spam zu landen. Als es aber dazu kam alle E-Mail-Adressen einzubinden bekamen wir - leider - eine sehr persönliche Mail von allen Anbietern, wo wir bestätigen mussten, dass wir eine reale Organisation sind und auch die Anti-Spam-Verordnung unterzeichnen sollen. Da wir uns rechtlich nicht Belangen wollten, vielen diese vielversprechenden Tools schnell weg.
+
+**Warum über keinen E-Mail-Anbieter? (Gmail, Outlook, ...)**
+
+Weil wir sofort im Spam landen. Als neues E-Mail-Konto kann man nur 25-50 Mails versenden, weil man erst ab einer gewissen Zeit mehr als die genannten Mails versenden kann. Deshalb konnten wir den Angriff nicht durchführen.
+
+
+**Was würde ein echter Angreifer machen?**
+
+
+Eigener Server & Domain-Warmup: Statt seriöser Newsletter-Tools (die Identitätsnachweise fordern) mieten Angreifer eigene Server im Ausland, richten SPF/DKIM/DMARC ein und „wärmen“ neue Domains über Wochen mit langsam steigenden Mail-Mengen auf.
+
+Gekaperte Konten (Account Takeover): Angreifer übernehmen vorab ein echtes Konto (z. B. durch geleakte Passwörter). Wird die Phishing-Mail direkt von einem internen Schulkonto oder einem gehackten Firmenserver verschickt, greifen Spam-Filter und „Extern“-Warnungen nicht.
+
+Verschleierung beim Versand: Mails werden stark zeitverzögert (Throttling) und mit leicht variierenden Texten/Links verschickt, damit Sicherheitsfilter keine Massenmail erkennen.
+
+Reverse-Proxy statt statischer Website: Echte Angreifer schalten Tools wie Evilginx zwischen Opfer und echte Login-Seite, um neben dem Passwort auch das aktive Session-Cookie abzufangen und so die Zwei-Faktor-Authentifizierung (2FA) zu umgehen.
+
+Fazit für den Bericht: Euer Abbruch beweist, dass moderne Abwehrmechanismen (KYC-Prüfungen der Anbieter, Rate-Limiting) bereits vor dem eigentlichen Angriff greifen und die Hürde für Massen-Phishing massiv erhöhen.
+
+
+**Was haben wir gelernt?**
+
+Technik: Statisches Hosting (Vercel) erfordert Serverless-Datenbanken (Google Sheets statt lokalem PHP/CSV).
+
+Schutzmechanismen: Nicht die Fake-Website, sondern der unbemerkte Massenversand ist die größte Hürde – Anti-Spam-Filter, KYC-Prüfungen und Versandlimits stoppen Angriffe früh.
+
+Ethik: Ein erfolgreicher Sicherheitstest funktioniert auch ganz ohne das Speichern echter Passwörter.
+
+
+
+
 
 
 
