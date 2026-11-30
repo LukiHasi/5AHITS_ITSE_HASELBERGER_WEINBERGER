@@ -133,24 +133,24 @@ Weil wir sofort im Spam landen. Als neues E-Mail-Konto kann man nur 25-50 Mails 
 **Was würde ein echter Angreifer machen?**
 
 
-Eigener Server & Domain-Warmup: Statt seriöser Newsletter-Tools (die Identitätsnachweise fordern) mieten Angreifer eigene Server im Ausland, richten SPF/DKIM/DMARC ein und „wärmen“ neue Domains über Wochen mit langsam steigenden Mail-Mengen auf.
+- Eigener Server & Domain-Warmup: Statt seriöser Newsletter-Tools (die Identitätsnachweise fordern) mieten Angreifer eigene Server im Ausland, richten SPF/DKIM/DMARC ein und „wärmen“ neue Domains über Wochen mit langsam steigenden Mail-Mengen auf.
 
-Gekaperte Konten (Account Takeover): Angreifer übernehmen vorab ein echtes Konto (z. B. durch geleakte Passwörter). Wird die Phishing-Mail direkt von einem internen Schulkonto oder einem gehackten Firmenserver verschickt, greifen Spam-Filter und „Extern“-Warnungen nicht.
+- Gekaperte Konten (Account Takeover): Angreifer übernehmen vorab ein echtes Konto (z. B. durch geleakte Passwörter). Wird die Phishing-Mail direkt von einem internen Schulkonto oder einem gehackten Firmenserver verschickt, greifen Spam-Filter und „Extern“-Warnungen nicht.
 
-Verschleierung beim Versand: Mails werden stark zeitverzögert (Throttling) und mit leicht variierenden Texten/Links verschickt, damit Sicherheitsfilter keine Massenmail erkennen.
+- Verschleierung beim Versand: Mails werden stark zeitverzögert (Throttling) und mit leicht variierenden Texten/Links verschickt, damit Sicherheitsfilter keine Massenmail erkennen.
 
-Reverse-Proxy statt statischer Website: Echte Angreifer schalten Tools wie Evilginx zwischen Opfer und echte Login-Seite, um neben dem Passwort auch das aktive Session-Cookie abzufangen und so die Zwei-Faktor-Authentifizierung (2FA) zu umgehen.
+- Reverse-Proxy statt statischer Website: Echte Angreifer schalten Tools wie Evilginx zwischen Opfer und echte Login-Seite, um neben dem Passwort auch das aktive Session-Cookie abzufangen und so die Zwei-Faktor-Authentifizierung (2FA) zu umgehen.
 
-Fazit für den Bericht: Euer Abbruch beweist, dass moderne Abwehrmechanismen (KYC-Prüfungen der Anbieter, Rate-Limiting) bereits vor dem eigentlichen Angriff greifen und die Hürde für Massen-Phishing massiv erhöhen.
+- Fazit für den Bericht: Euer Abbruch beweist, dass moderne Abwehrmechanismen (KYC-Prüfungen der Anbieter, Rate-Limiting) bereits vor dem eigentlichen Angriff greifen und die Hürde für Massen-Phishing massiv erhöhen.
 
 
 **Was haben wir gelernt?**
 
-Technik: Statisches Hosting (Vercel) erfordert Serverless-Datenbanken (Google Sheets statt lokalem PHP/CSV).
+- Technik: Statisches Hosting (Vercel) erfordert Serverless-Datenbanken (Google Sheets statt lokalem PHP/CSV).
 
-Schutzmechanismen: Nicht die Fake-Website, sondern der unbemerkte Massenversand ist die größte Hürde – Anti-Spam-Filter, KYC-Prüfungen und Versandlimits stoppen Angriffe früh.
+- Schutzmechanismen: Nicht die Fake-Website, sondern der unbemerkte Massenversand ist die größte Hürde – Anti-Spam-Filter, KYC-Prüfungen und Versandlimits stoppen Angriffe früh.
 
-Ethik: Ein erfolgreicher Sicherheitstest funktioniert auch ganz ohne das Speichern echter Passwörter.
+- Ethik: Ein erfolgreicher Sicherheitstest funktioniert auch ganz ohne das Speichern echter Passwörter.
 
 
 
