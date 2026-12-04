@@ -125,9 +125,6 @@ GAR NICHT
 
 Bei unserem Projekt gab es  ein wesentliches Problem, und zwar das Senden der E-Mails ohne eigenen Mailserver. Wir verwendeten verschiedene Tools, die zum versenden von Newsletter gedacht sind. Unter anderem ***Sender.net***, ***Rapidmail*** und ***Brevo***. All diese Plattformen waren für unser Vorhaben sehr vielversprechend. Wir konnten E-Mails verschicken, ohne im Spam zu landen. Als es aber dazu kam alle E-Mail-Adressen einzubinden bekamen wir - leider - eine sehr persönliche Mail von allen Anbietern, wo wir bestätigen mussten, dass wir eine reale Organisation sind und auch die Anti-Spam-Verordnung unterzeichnen sollen. Da wir uns rechtlich nicht Belangen wollten, vielen diese vielversprechenden Tools schnell weg.
 
-**Warum über keinen E-Mail-Anbieter? (Gmail, Outlook, ...)**
-
-Weil wir sofort im Spam landen. Als neues E-Mail-Konto kann man nur 25-50 Mails versenden, weil man erst ab einer gewissen Zeit mehr als die genannten Mails versenden kann. Deshalb konnten wir den Angriff nicht durchführen.
 
 
 **Was würde ein echter Angreifer machen?**
@@ -154,6 +151,61 @@ Weil wir sofort im Spam landen. Als neues E-Mail-Konto kann man nur 25-50 Mails 
 
 
 
+## Ausführung des Angriffs und Ergebnisse/Erkenntnisse
+
+### Ausführung des Angriffs
+
+Nachdem die technische Umsetzung der Website abgeschlossen war, konnten wir uns auf die Vorbereitung und Durchführung des Tests konzentrieren. Dabei stellte sich zunächst die Frage, wie wir die benötigte Domain und die dazugehörigen E-Mail-Adressen einrichten und für unser Projekt verwenden können.
+
+### Einrichtung der Domain und E-Mail-Adressen
+
+Für die Bereitstellung unserer Domain verwendeten wir die Plattform **World4You**. Über die Benutzeroberfläche konnten wir eine eigene Domain registrieren und anschließend zwei dazugehörige E-Mail-Adressen einrichten.
+
+Damit hatten wir eine eigene Domain sowie passende Absenderadressen, die wir für die Kommunikation im Rahmen unseres Projekts verwenden konnten.
+
+### Versand der E-Mails
+
+Nach der Einrichtung der E-Mail-Adressen begannen wir mit der Vorbereitung des E-Mail-Versands.
+
+Die Empfängerlisten wurden anhand der zuvor ermittelten E-Mail-Adressen zusammengestellt. Dabei teilten wir die Empfänger in mehrere kleinere Gruppen auf.
+
+Der Versand erfolgte schrittweise in Blöcken von jeweils ungefähr 75 E-Mail-Adressen. Zwischen den einzelnen Versandabschnitten wurden zeitliche Abstände eingeplant.
+
+Anschließend konnten wir die vorbereiteten E-Mails versenden und die Reaktionen auf unsere Kampagne beobachten.
+
+
+### Ergebnisse
+
+Im Gegensatz zu unseren ersten Versuchen konnten wir mit der eingerichteten Domain und den dazugehörigen E-Mail-Adressen die geplante E-Mail-Kampagne tatsächlich umsetzen.
+
+Damit war ein wesentlicher Teil unseres ursprünglichen Projekts erfolgreich abgeschlossen. Wir konnten sowohl die Website als auch die notwendige E-Mail-Infrastruktur bereitstellen und miteinander verbinden.
+
+Die technische Umsetzung zeigte, dass neben der eigentlichen Website auch die Infrastruktur rund um Domain, E-Mail-Adressen und Versand eine wichtige Rolle bei einem solchen Sicherheitstest spielt.
+
+### Erkenntnisse aus der Durchführung
+
+Während der Durchführung konnten wir mehrere wichtige Erkenntnisse sammeln:
+
+- **Domainverwaltung:** Über World4You konnten wir eine eigene Domain registrieren und die dazugehörigen E-Mail-Adressen einrichten.
+- **E-Mail-Infrastruktur:** Für eine realistische Simulation ist nicht nur die Gestaltung der E-Mail entscheidend, sondern auch die technische Einrichtung der Absenderdomain.
+- **Empfängerverwaltung:** Eine strukturierte Aufteilung der Empfänger erleichtert die Organisation und Auswertung einer größeren Kampagne.
+- **Website:** Die zuvor entwickelte Website konnte als zentrale Oberfläche für unseren Test verwendet werden.
+- **Sicherheitsmechanismen:** Die Durchführung zeigte, wie wichtig E-Mail-Sicherheitsmechanismen, Spam-Filter und Schutzmaßnahmen gegen Phishing sind.
+
+### Was haben wir gelernt?
+
+- **Technik:** Wir konnten Erfahrungen mit Domainregistrierung, E-Mail-Einrichtung, Webhosting und der Verbindung verschiedener Dienste sammeln.
+- **Organisation:** Bei einer größeren E-Mail-Kampagne ist eine strukturierte Verwaltung der Empfänger und Versandabschnitte notwendig.
+- **IT-Sicherheit:** Bereits eine optisch überzeugende Website kann im Zusammenhang mit einer entsprechend gestalteten E-Mail ein Sicherheitsrisiko darstellen.
+- **Bewusstsein:** Der Test verdeutlichte, wie wichtig es ist, bei E-Mails auf den Absender, die verlinkte Domain und ungewöhnliche Aufforderungen zur Eingabe von Zugangsdaten zu achten.
+
+### Fazit
+
+Unser Projekt konnte nach anfänglichen Schwierigkeiten bei der E-Mail-Infrastruktur erfolgreich umgesetzt werden. Besonders die Einrichtung einer eigenen Domain über World4You und die Erstellung der dazugehörigen E-Mail-Adressen waren wichtige Schritte.
+
+Wir konnten dadurch die ursprünglich geplante technische Umgebung aufbauen und unseren Phishing-Test praktisch durchführen. Dabei wurde deutlich, dass ein Phishing-Angriff aus mehreren Komponenten besteht und nicht allein die Gestaltung einer Website ausschlaggebend ist.
+
+Das Projekt hat uns einen guten Einblick in die Funktionsweise von Phishing und die Bedeutung moderner Schutzmechanismen gegeben.
 
 
 
