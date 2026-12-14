@@ -128,19 +128,7 @@ Bei unserem Projekt gab es ein wesentliches Problem, und zwar das Senden der E-M
  
  
  
-**Was würde ein echter Angreifer machen?**
- 
- 
-- Eigener Server & Domain-Warmup: Statt seriöser Newsletter-Tools (die Identitätsnachweise fordern) mieten Angreifer eigene Server im Ausland, richten SPF/DKIM/DMARC ein und „wärmen" neue Domains über Wochen mit langsam steigenden Mail-Mengen auf.
- 
-- Gekaperte Konten (Account Takeover): Angreifer übernehmen vorab ein echtes Konto (z. B. durch geleakte Passwörter). Wird die Phishing-Mail direkt von einem internen Schulkonto oder einem gehackten Firmenserver verschickt, greifen Spam-Filter und „Extern"-Warnungen nicht.
- 
-- Verschleierung beim Versand: Mails werden stark zeitverzögert (Throttling) und mit leicht variierenden Texten/Links verschickt, damit Sicherheitsfilter keine Massenmail erkennen.
- 
-- Reverse-Proxy statt statischer Website: Echte Angreifer schalten Tools wie Evilginx zwischen Opfer und echte Login-Seite, um neben dem Passwort auch das aktive Session-Cookie abzufangen und so die Zwei-Faktor-Authentifizierung (2FA) zu umgehen.
- 
-- Fazit für den Bericht: Euer Abbruch beweist, dass moderne Abwehrmechanismen (KYC-Prüfungen der Anbieter, Rate-Limiting) bereits vor dem eigentlichen Angriff greifen und die Hürde für Massen-Phishing massiv erhöhen.
- 
+
  
 **Was haben wir gelernt?**
  
@@ -186,7 +174,9 @@ Die technische Umsetzung zeigte, dass neben der eigentlichen Website auch die In
 Aus der HTL Braunau haben sich ca. 300 Leute angemeldet und es haben sich auch nach der Auflösung viele Leute aus unserem privaten Umkreis bei uns gemeldet. Also das Gewinnspiel war durchaus bekannt.
  
 <img width="875" height="187" alt="image" src="https://github.com/user-attachments/assets/978fad1d-4d55-472e-ada0-48be98fc5cc3" />
- 
+<img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/00f9a18d-eb52-4790-8c1d-5fb40e665e0c" />
+
+ <img width="3052" height="1962" alt="image" src="https://github.com/user-attachments/assets/b1085514-1acc-4009-8487-554b79bed369" />
 ### Erkenntnisse aus der Durchführung
  
 Während der Durchführung konnten wir mehrere wichtige Erkenntnisse sammeln:
