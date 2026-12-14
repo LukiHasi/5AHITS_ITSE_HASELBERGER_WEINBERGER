@@ -183,6 +183,10 @@ Damit war ein wesentlicher Teil unseres ursprünglichen Projekts erfolgreich abg
 
 Die technische Umsetzung zeigte, dass neben der eigentlichen Website auch die Infrastruktur rund um Domain, E-Mail-Adressen und Versand eine wichtige Rolle bei einem solchen Sicherheitstest spielt.
 
+Aus der HTL Braunau haben sich ca. 300 Leute angemeldet und es haben sich auch nach der Auslösung viele Leute aus unserem Privaten Umkreis bei uns gemeldet. Also das Gewinnspiel war durchaus bekannt.
+
+<img width="875" height="187" alt="image" src="https://github.com/user-attachments/assets/978fad1d-4d55-472e-ada0-48be98fc5cc3" />
+
 ### Erkenntnisse aus der Durchführung
 
 Während der Durchführung konnten wir mehrere wichtige Erkenntnisse sammeln:
