@@ -5,7 +5,7 @@
 **Verfasser:** David Weinberger, Lukas Haselberger, Simon Klingesberger, Flori Bub Zöhner (nicht performativ) <br>
 **Fach:** ITSE-Labor <br>
 **Datum:** 14.12.2026 <br>
-**Aufgabe:** Übungen 3 - HTL Attack Szenario <br>
+**Aufgabe:** Übung 3 - HTL Attack Szenario <br>
 **Link:**  https://www.franzmatejka.at/htl/doc/ITSI_3/abgaben.html
  
 ---
