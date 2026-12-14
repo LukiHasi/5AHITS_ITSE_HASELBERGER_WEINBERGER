@@ -4,8 +4,8 @@
 **Klasse:** 5AHITS <br>
 **Verfasser:** David Weinberger, Lukas Haselberger, Simon Klingesberger, Flori Bub Zöhner (nicht performativ) <br>
 **Fach:** ITSE-Labor <br>
-**Datum:** [TODO: Datum des ersten Labortags eintragen, z.B. 11.10.2026] <br>
-**Aufgabe:** [TODO: Worksheettitel mit Nummer aus Teams, z.B. "Ü5 Angriff auf die HTL Braunau"] <br>
+**Datum:** 14.12.2026 <br>
+**Aufgabe:** Übungen 3 - HTL Attack Szenario <br>
 **Link:**  https://www.franzmatejka.at/htl/doc/ITSI_3/abgaben.html
  
 ---
