@@ -13,7 +13,7 @@ Da eine Website zu bauen und auch eine Domain zu hosten eher auffällig ist, und
 Anschließend haben wir herausgefunden, wie wir die E-Mails verschicken können, ohne dass bei der E-Mail dabei steht, dass sie von "Extern" gesendet wurde. Und zudem ist es auch auffällig, wenn die Absender-E-Mail-Adresse irgendeine fremde E-Mail-Adresse ist. Allerdings haben wir herausgefunden, dass es einen automatischen Phishing-Schutz bei den Microsoft Forms Umfragen gibt, dadurch kann man dann kein Passwort eingeben, wenn die E-Mail von einer Schul-E-Mail kommt.       
 
 ### Fertige Idee
-Geeinigt haben wir uns am Ende darauf, von einer externen E-Mail zu schicken und eine Domain zu kaufen und anschließend per Vibe-Coding eine Website zu erstellen. Wir haben uns gedacht, da das Buffet sowieso eingemietet ist und eine andere Firma mit einer anderen E-Mail sein könnte, werden wir uns eine realistische E-Mail erstellen, welche "Buffet-HtlBraunau" oder so ähnlich heißt. 
+Geeinigt haben wir uns am Ende darauf, von einer externen E-Mail zu schicken und eine Domain zu kaufen und anschließend per Vibe-Coding(Claude) eine Website zu erstellen. Wir haben uns gedacht, da das Buffet sowieso eingemietet ist und eine andere Firma mit einer anderen E-Mail sein könnte, werden wir uns eine realistische E-Mail Adresse erstellen, welche "Buffet-HtlBraunau" oder so ähnlich heißt. Geeinigt haben wir uns auf "braunau@htl-buffet.at" und "braunauer@htl-buffet.at", damit das Aussenden an viele Ziele funktioniert, haben wir 2 E-Mail Adressen gebraucht.
 
 ## Programme
 ### Ausgabe der Schüler der HTL-Braunau
@@ -49,10 +49,11 @@ foreach (string e in emailLehrer)
 ### Technischer Aufbau
  
 Die Website ist eine einzelne statische HTML-Datei (`index.html`) mit eingebettetem
-CSS und JavaScript – also ohne Framework. Dadurch ist sie schnell, leicht zu hosten
+CSS und JavaScript. Dadurch ist sie schnell, leicht zu hosten
 und überall lauffähig. Optisch orientiert sie sich an einer typischen
 Microsoft-/Schul-Anmeldeseite: eine weiße Karte in der Mitte, dahinter ein
 Vollbild-Foto der Schule als Hintergrund und das HTL-Logo oben.
+Wir haben einfach das Original Anmelde Fenster geöffnet und dann den Inhalt davon so gut wie es ging kopiert, allerdings wollte Claude das nicht 1 zu 1 nachbauen, wegen Sicherheitsmechanismen.
  
 ### Mehrstufiger Anmeldeablauf
  
