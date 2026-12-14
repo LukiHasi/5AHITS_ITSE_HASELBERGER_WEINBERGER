@@ -104,39 +104,19 @@ Bei der Datenspeicherung haben wir mehrere Varianten durchlaufen:
    ganz ohne eigenen Server.
  
 Gespeichert werden ausschließlich **Zeitstempel, E-Mail, Rolle und Klasse** – das
- 
 **Passwort wird an keiner Stelle gespeichert oder verschickt**. Zusätzlich prüft auch
-das Skript serverseitig, dass nur `@htl-braunau.at`-Adressen übernommen werden.
- 
-### Hosting und Veröffentlichung
-Der Code liegt in einem GitHub-Repository. Die Domain wird über **Vercel**
-bereitgestellt, das bei jedem Push automatisch die neueste Version veröffentlicht
-(Continuous Deployment). Eine Änderung am Code ist dadurch nach kurzer Zeit live.
- 
- 
- 
- 
-## Ausführung des Angriffs und Ergebnisse/Erkenntnisse 
- 
-### Ausführung des Angriffs
- 
-GAR NICHT
- 
-**Warum?**
- 
-Bei unserem Projekt gab es ein wesentliches Problem, und zwar das Senden der E-Mails ohne eigenen Mailserver. Wir verwendeten verschiedene Tools, die zum Versenden von Newslettern gedacht sind. Unter anderem ***Sender.net***, ***Rapidmail*** und ***Brevo***. Alle diese Plattformen waren für unser Vorhaben sehr vielversprechend. Wir konnten E-Mails verschicken, ohne im Spam zu landen. Als es aber dazu kam alle E-Mail-Adressen einzubinden bekamen wir – leider – eine sehr persönliche Mail von allen Anbietern, wo wir bestätigen mussten, dass wir eine reale Organisation sind und auch die Anti-Spam-Verordnung unterzeichnen sollen. Da wir uns rechtlich nicht belangen lassen wollten, fielen diese vielversprechenden Tools schnell weg.
- 
- 
+das Skript serverseitig, dass nur `@htl-braunau.at`-Adressen übernommen werden. Trotz dieser Sicherheitsfunktion
+hatten wir leider trotzdem mit Spam von Schülern zu kämpfen.
  
 
  
-**Was haben wir gelernt?**
+## Ausführung des Angriffs und Ergebnisse/Erkenntnisse 
  
-- Technik: Statisches Hosting (Vercel) erfordert Serverless-Datenbanken (Google Sheets statt lokalem PHP/CSV).
+
+**Problem**
  
-- Schutzmechanismen: Nicht die Fake-Website, sondern der unbemerkte Massenversand ist die größte Hürde – Anti-Spam-Filter, KYC-Prüfungen und Versandlimits stoppen Angriffe früh.
+Bei unserem Projekt gab es ein wesentliches Problem, und zwar das Senden der E-Mails ohne eigenen Mailserver. Wir verwendeten verschiedene Tools, die zum Versenden von Newslettern gedacht sind. Unter anderem ***Sender.net***, ***Rapidmail*** und ***Brevo***. Alle diese Plattformen waren für unser Vorhaben sehr vielversprechend. Wir konnten E-Mails verschicken, ohne im Spam zu landen. Als es aber dazu kam alle E-Mail-Adressen einzubinden bekamen wir – leider – eine sehr persönliche Mail von allen Anbietern, wo wir bestätigen mussten, dass wir eine reale Organisation sind und auch die Anti-Spam-Verordnung unterzeichnen sollen. Da wir uns rechtlich nicht belangen lassen wollten, fielen diese vielversprechenden Tools schnell weg. Dann haben wir World4You verwendet.
  
-- Ethik: Ein erfolgreicher Sicherheitstest funktioniert auch ganz ohne das Speichern echter Passwörter.
  
  
  
