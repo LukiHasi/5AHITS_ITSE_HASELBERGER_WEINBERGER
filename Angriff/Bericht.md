@@ -197,20 +197,6 @@ Während der Durchführung konnten wir mehrere wichtige Erkenntnisse sammeln:
 - **Website:** Die zuvor entwickelte Website konnte als zentrale Oberfläche für unseren Test verwendet werden.
 - **Sicherheitsmechanismen:** Die Durchführung zeigte, wie wichtig E-Mail-Sicherheitsmechanismen, Spam-Filter und Schutzmaßnahmen gegen Phishing sind.
 
-### Was haben wir gelernt?
-
-- **Technik:** Wir konnten Erfahrungen mit Domainregistrierung, E-Mail-Einrichtung, Webhosting und der Verbindung verschiedener Dienste sammeln.
-- **Organisation:** Bei einer größeren E-Mail-Kampagne ist eine strukturierte Verwaltung der Empfänger und Versandabschnitte notwendig.
-- **IT-Sicherheit:** Bereits eine optisch überzeugende Website kann im Zusammenhang mit einer entsprechend gestalteten E-Mail ein Sicherheitsrisiko darstellen.
-- **Bewusstsein:** Der Test verdeutlichte, wie wichtig es ist, bei E-Mails auf den Absender, die verlinkte Domain und ungewöhnliche Aufforderungen zur Eingabe von Zugangsdaten zu achten.
-
-### Fazit
-
-Unser Projekt konnte nach anfänglichen Schwierigkeiten bei der E-Mail-Infrastruktur erfolgreich umgesetzt werden. Besonders die Einrichtung einer eigenen Domain über World4You und die Erstellung der dazugehörigen E-Mail-Adressen waren wichtige Schritte.
-
-Wir konnten dadurch die ursprünglich geplante technische Umgebung aufbauen und unseren Phishing-Test praktisch durchführen. Dabei wurde deutlich, dass ein Phishing-Angriff aus mehreren Komponenten besteht und nicht allein die Gestaltung einer Website ausschlaggebend ist.
-
-Das Projekt hat uns einen guten Einblick in die Funktionsweise von Phishing und die Bedeutung moderner Schutzmechanismen gegeben.
 
 
 
