@@ -128,7 +128,7 @@ Nachdem die technische Umsetzung der Website abgeschlossen war, konnten wir uns 
  
 ### Einrichtung der Domain und E-Mail-Adressen
  
-Für die Bereitstellung unserer Domain verwendeten wir die Plattform **World4You**. Über die Benutzeroberfläche konnten wir eine eigene Domain registrieren und anschließend zwei dazugehörige E-Mail-Adressen einrichten.
+Für die Bereitstellung unserer Domain verwendeten wir die Plattform **World4You**. Über die Benutzeroberfläche konnten wir eine eigene Domain registrieren und anschließend zwei dazugehörige E-Mail-Adressen einrichten. Damit uns Outlook nicht als Extern markiert, mussten wir auch noch die DNS-Records bei der Domäne einstellen, also DKIM und SPF.
  
 Damit hatten wir eine eigene Domain sowie passende Absenderadressen, die wir für die Kommunikation im Rahmen unseres Projekts verwenden konnten.
  
@@ -158,14 +158,4 @@ Aus der HTL Braunau haben sich ca. 300 Leute angemeldet und es haben sich auch n
 
  <img width="3052" height="1962" alt="image" src="https://github.com/user-attachments/assets/b1085514-1acc-4009-8487-554b79bed369" />
 
- 
-### Erkenntnisse aus der Durchführung
- 
-Während der Durchführung konnten wir mehrere wichtige Erkenntnisse sammeln:
- 
-- **Domainverwaltung:** Über World4You konnten wir eine eigene Domain registrieren und die dazugehörigen E-Mail-Adressen einrichten.
-- **E-Mail-Infrastruktur:** Für eine realistische Simulation ist nicht nur die Gestaltung der E-Mail entscheidend, sondern auch die technische Einrichtung der Absenderdomain.
-- **Empfängerverwaltung:** Eine strukturierte Aufteilung der Empfänger erleichtert die Organisation und Auswertung einer größeren Kampagne.
-- **Website:** Die zuvor entwickelte Website konnte als zentrale Oberfläche für unseren Test verwendet werden.
-- **Sicherheitsmechanismen:** Die Durchführung zeigte, wie wichtig E-Mail-Sicherheitsmechanismen, Spam-Filter und Schutzmaßnahmen gegen Phishing sind.
  
