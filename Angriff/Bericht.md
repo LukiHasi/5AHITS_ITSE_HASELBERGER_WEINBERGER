@@ -131,7 +131,7 @@ Für die Bereitstellung unserer Domain verwendeten wir die Plattform **World4You
 Damit hatten wir eine eigene Domain sowie passende Absenderadressen, die wir für die Kommunikation im Rahmen unseres Projekts verwenden konnten.
  
 ### Versand der E-Mails
- 
+
 Nach der Einrichtung der E-Mail-Adressen begannen wir mit der Vorbereitung des E-Mail-Versands.
  
 Die Empfängerlisten wurden anhand der zuvor ermittelten E-Mail-Adressen zusammengestellt. Dabei teilten wir die Empfänger in mehrere kleinere Gruppen auf.
