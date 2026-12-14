@@ -53,7 +53,7 @@ CSS und JavaScript. Dadurch ist sie schnell, leicht zu hosten
 und überall lauffähig. Optisch orientiert sie sich an einer typischen
 Microsoft-/Schul-Anmeldeseite: eine weiße Karte in der Mitte, dahinter ein
 Vollbild-Foto der Schule als Hintergrund und das HTL-Logo oben.
-Wir haben einfach das originale Anmeldefenster geöffnet und dann den Inhalt davon so gut wie es ging kopiert, allerdings wollte Claude das nicht 1 zu 1 nachbauen, wegen Sicherheitsmechanismen.
+Wir haben einfach das originale Anmeldefenster von Microsoft der HTL Braunau geöffnet und dann den Inhalt davon so gut wie es ging kopiert, allerdings wollte Claude das nicht 1 zu 1 nachbauen, wegen Sicherheitsmechanismen. Aber wie man weiter unten auf den Screenshots sieht, kommt unser Nachbau der echten Seite sehr nahe.
  
 ### Mehrstufiger Anmeldeablauf
  
