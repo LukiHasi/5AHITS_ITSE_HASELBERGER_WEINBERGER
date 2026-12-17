@@ -2,7 +2,7 @@
  
 ---
 **Klasse:** 5AHITS <br>
-**Verfasser:** David Weinberger, Lukas Haselberger, Simon Klingesberger, Flori Bub Zöhner (nicht performativ) <br>
+**Verfasser:** David Weinberger, Lukas Haselberger, Simon Klingesberger, Florian Zöhner <br>
 **Fach:** ITSE-Labor <br>
 **Datum:** 14.12.2026 <br>
 **Aufgabe:** Übung 3 - HTL Attack Szenario <br>
