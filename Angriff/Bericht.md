@@ -6,7 +6,7 @@
 **Fach:** ITSE-Labor <br>
 **Datum:** 14.12.2026 <br>
 **Aufgabe:** Übung 3 - HTL Attack Szenario <br>
-**Link:**  https://www.franzmatejka.at/htl/doc/ITSI_3/abgaben.html
+**Link:**  https://www.franzmatejka.at/htl/doc/ITSI_5/itsi5-lab/03_attack_scenario.html
  
 ---
  
@@ -153,16 +153,6 @@ Aus der HTL Braunau haben sich ca. 300 Leute angemeldet und es haben sich auch n
 <img width="875" height="187" alt="image" src="https://github.com/user-attachments/assets/978fad1d-4d55-472e-ada0-48be98fc5cc3" />
 <img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/00f9a18d-eb52-4790-8c1d-5fb40e665e0c" />
 <img width="3052" height="1962" alt="image" src="https://github.com/user-attachments/assets/b1085514-1acc-4009-8487-554b79bed369" />
- 
-### Erkenntnisse aus der Durchführung
- 
-Während der Durchführung konnten wir mehrere wichtige Erkenntnisse sammeln:
- 
-- **Domainverwaltung:** Über World4You konnten wir eine eigene Domain registrieren und die dazugehörigen E-Mail-Adressen einrichten.
-- **E-Mail-Infrastruktur:** Für eine realistische Simulation ist nicht nur die Gestaltung der E-Mail entscheidend, sondern auch die technische Einrichtung der Absenderdomain (SPF, DKIM).
-- **Empfängerverwaltung:** Eine strukturierte Aufteilung der Empfänger erleichtert die Organisation und Auswertung einer größeren Kampagne.
-- **Website:** Die zuvor entwickelte Website konnte als zentrale Oberfläche für unseren Test verwendet werden.
-- **Sicherheitsmechanismen:** Die Durchführung zeigte, wie wichtig E-Mail-Sicherheitsmechanismen, Spam-Filter und Schutzmaßnahmen gegen Phishing sind.
  
 ## Quellen
  
