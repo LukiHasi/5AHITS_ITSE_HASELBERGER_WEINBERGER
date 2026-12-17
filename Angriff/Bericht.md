@@ -150,9 +150,9 @@ Die technische Umsetzung zeigte, dass neben der eigentlichen Website auch die In
  
 Aus der HTL Braunau haben sich ca. 300 Leute angemeldet und es haben sich auch nach der Auflösung viele Leute aus unserem privaten Umkreis bei uns gemeldet. Also das Gewinnspiel war durchaus bekannt.
  
-<img width="875" height="187" alt="image" src="https://github.com/user-attachments/assets/978fad1d-4d55-472e-ada0-48be98fc5cc3" />
-<img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/00f9a18d-eb52-4790-8c1d-5fb40e665e0c" />
-<img width="3052" height="1962" alt="image" src="https://github.com/user-attachments/assets/b1085514-1acc-4009-8487-554b79bed369" />
+<img alt="image" src="https://github.com/user-attachments/assets/978fad1d-4d55-472e-ada0-48be98fc5cc3" />
+<img alt="image" src="https://github.com/user-attachments/assets/00f9a18d-eb52-4790-8c1d-5fb40e665e0c" />
+<img alt="image" src="https://github.com/user-attachments/assets/b1085514-1acc-4009-8487-554b79bed369" />
  
 ## Quellen
  
